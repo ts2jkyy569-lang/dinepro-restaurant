@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { FaArrowDown } from "react-icons/fa";
-import heroImage from "../assets/images/hero.jpg";
+import heroImage from "../assets/images/hero.webp"; // Ensure you have a hero image in the specified path
 
 export default function Hero() {
   return (

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { FaAward, FaUsers, FaUtensils } from "react-icons/fa";
-import aboutImage from "../assets/images/about.jpg";
+import aboutImage from "../assets/images/about.webp";
 
 export default function About() {
   const stats = [

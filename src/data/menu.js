@@ -1,9 +1,9 @@
-import steak from "../assets/images/steak.jpg";
-import pasta from "../assets/images/pasta.jpg";
-import seafood from "../assets/images/seafood.jpg";
-import burger from "../assets/images/burger.jpg";
-import alfredo from "../assets/images/alfredo.jpg";
-import dessert from "../assets/images/dessert.jpg";
+import steak from "../assets/images/steak.webp";
+import pasta from "../assets/images/pasta.webp";
+import seafood from "../assets/images/seafood.webp";
+import burger from "../assets/images/burger.webp";
+import alfredo from "../assets/images/alfredo.webp";
+import dessert from "../assets/images/dessert.webp";
 
 const menu = [
   {
